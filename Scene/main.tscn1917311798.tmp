@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dtucgv33l33ry"]
+
+[ext_resource type="Texture2D" uid="uid://2h6ydwd22k20" path="res://Asset/Bg.png" id="1_f6udf"]
+[ext_resource type="PackedScene" uid="uid://bj6noakj3abjf" path="res://Scene/space_ship.tscn" id="2_sblpm"]
+[ext_resource type="Script" uid="uid://b03aoaod560jg" path="res://Scripts/EnemySpawner.gd" id="3_2wwxx"]
+[ext_resource type="PackedScene" uid="uid://b3s183xka2jhv" path="res://Scene/game_ui.tscn" id="5_3amdw"]
+
+[node name="Main" type="Node2D" unique_id=189294816]
+
+[node name="Background" type="Sprite2D" parent="." unique_id=944330430]
+position = Vector2(366, 643.5)
+scale = Vector2(0.7128906, 0.83919275)
+texture = ExtResource("1_f6udf")
+
+[node name="SpaceShip" parent="." unique_id=499471974 node_paths=PackedStringArray("ui_manager") instance=ExtResource("2_sblpm")]
+position = Vector2(349, 846)
+ui_manager = NodePath("../GameUI")
+
+[node name="EnemySpawner" type="Node2D" parent="." unique_id=2138004281]
+script = ExtResource("3_2wwxx")
+
+[node name="GameUI" parent="." unique_id=1010296024 instance=ExtResource("5_3amdw")]

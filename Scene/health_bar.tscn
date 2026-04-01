@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://b5l4wynoldugd"]
+
+[ext_resource type="Texture2D" uid="uid://cf3j2ud7tyuh4" path="res://Asset/Bar.png" id="1_5a2qa"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5a2qa"]
+texture = ExtResource("1_5a2qa")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8ylvg"]
+bg_color = Color(0.92156863, 0.23137255, 0.3137255, 1)
+
+[node name="GameSceneUi" type="Control" unique_id=1023531699]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HealthBar" type="ProgressBar" parent="." unique_id=960300177]
+layout_mode = 1
+offset_left = 47.0
+offset_top = 49.0
+offset_right = 347.0
+offset_bottom = 99.0
+theme_override_styles/background = SubResource("StyleBoxTexture_5a2qa")
+theme_override_styles/fill = SubResource("StyleBoxFlat_8ylvg")

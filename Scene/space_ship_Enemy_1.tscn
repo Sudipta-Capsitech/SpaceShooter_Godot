@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://bxqtqny2cqx5p"]
+
+[ext_resource type="Script" uid="uid://vupmb7mgnjw6" path="res://Scripts/SpaceShipEnemy.gd" id="1_w6d2k"]
+[ext_resource type="PackedScene" uid="uid://dcj3ben28alfy" path="res://Scene/bullet.tscn" id="2_qfqjo"]
+[ext_resource type="Texture2D" uid="uid://cwf6c8bnwi8im" path="res://Asset/3_Ship (1).png" id="3_w6d2k"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1wakh"]
+size = Vector2(102.088104, 57)
+
+[node name="SpaceShip_Enemy" type="CharacterBody2D" unique_id=499471974]
+position = Vector2(349, 812)
+rotation = 3.1415927
+scale = Vector2(0.66, 0.66)
+script = ExtResource("1_w6d2k")
+bullet_scene = ExtResource("2_qfqjo")
+bullet_interval = 6.0
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=669662464]
+scale = Vector2(0.885, 0.885)
+texture = ExtResource("3_w6d2k")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1925735463]
+position = Vector2(3.0441284, 3.5)
+scale = Vector2(1.0000004, 1.0000004)
+shape = SubResource("RectangleShape2D_1wakh")
+
+[node name="GunPoint" type="Marker2D" parent="." unique_id=1486063]
+position = Vector2(78, 0.9999956)

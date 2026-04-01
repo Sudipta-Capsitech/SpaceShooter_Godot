@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://cdge4ar0cqs2w"]
+
+[ext_resource type="Script" uid="uid://vupmb7mgnjw6" path="res://Scripts/SpaceShipEnemy.gd" id="1_2t4ox"]
+[ext_resource type="Script" uid="uid://bh1wyunmdyi2b" path="res://Scripts/Bullet.gd" id="2_crms1"]
+[ext_resource type="Texture2D" uid="uid://dvjal0b2am0u0" path="res://Asset/Bullet.png" id="3_hm7br"]
+[ext_resource type="Texture2D" uid="uid://btj6w4pmlj10o" path="res://Asset/1_Ship.png" id="3_kq0ho"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_w63l4"]
+radius = 2.0
+height = 14.0
+
+[sub_resource type="PackedScene" id="PackedScene_u6rvo"]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Bullet", "position", "script", "Area2D", "Sprite2D", "scale", "texture", "CollisionShape2D", "shape"),
+"node_count": 3,
+"node_ids": PackedInt32Array(1409351301, 199452258, 259274558),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 3, 0, -1, 2, 1, 0, 2, 1, 0, 0, 0, 4, 4, -1, 2, 5, 2, 6, 3, 0, 0, 0, 7, 7, -1, 1, 8, 4, 0),
+"variants": [Vector2(198, 353), ExtResource("2_crms1"), Vector2(0.34, 0.34), ExtResource("3_hm7br"), SubResource("CapsuleShape2D_w63l4")],
+"version": 3
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1wakh"]
+size = Vector2(102.088104, 57)
+
+[node name="SpaceShip_Enemy" type="CharacterBody2D" unique_id=499471974]
+position = Vector2(349, 812)
+rotation = 1.5707964
+scale = Vector2(0.425, 0.425)
+script = ExtResource("1_2t4ox")
+bullet_scene = SubResource("PackedScene_u6rvo")
+bullet_interval = 6.0
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=669662464]
+scale = Vector2(0.885, 0.885)
+texture = ExtResource("3_kq0ho")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1925735463]
+position = Vector2(3.0441284, 3.5)
+scale = Vector2(1.0000004, 1.0000004)
+shape = SubResource("RectangleShape2D_1wakh")
+
+[node name="GunPoint" type="Marker2D" parent="." unique_id=1486063]
+position = Vector2(78, 0.9999956)

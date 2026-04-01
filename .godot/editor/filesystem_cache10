@@ -1,0 +1,29 @@
+72322a848ab928aa5c89f0cb78209805
+::res://::1775047140
+README.md::TextFile::-1::1775046880::0::1::::<><><>0<>0<><>::
+::res://Asset/::1775047068
+1_Ship.png::CompressedTexture2D::3740511173753452288::1774866313::1775047140::1::::<><><>0<>0<>7c950914973656112fc65e9c42cae111<>res://.godot/imported/1_Ship.png-e6bc4f287bce6a55a633c6f0f2de6216.ctex::
+2_Ship.png::CompressedTexture2D::2074981975059179695::1774867816::1775047140::1::::<><><>0<>0<>328cecd3b4b1d2f368d4d46ea4426fd9<>res://.godot/imported/2_Ship.png-03b32f5cdaaf8e2e15a47e6383d846ba.ctex::
+3_Ship (1).png::CompressedTexture2D::6329205349992555552::1774867867::1775047140::1::::<><><>0<>0<>7307acbfc9305d9bb82bd3939500a1e2<>res://.godot/imported/3_Ship (1).png-a6a03c5816b5075797578ad61214c5ec.ctex::
+Bar.png::CompressedTexture2D::5182183888642074891::1774855989::1775047140::1::::<><><>0<>0<>740be79d30345de0a38e4f917e404987<>res://.godot/imported/Bar.png-76bca808168ff6c876d338671d749ea1.ctex::
+Bg.png::CompressedTexture2D::1911474700063979327::1774597351::1775047141::1::::<><><>0<>0<>a9430e8af7e02a165b799b2218baa219<>res://.godot/imported/Bg.png-9c8d839eae379b7080efe809c241c4dc.ctex::
+Bullet.png::CompressedTexture2D::8651828126853290789::1774597896::1775047140::1::::<><><>0<>0<>c997c8e69469e3f1a87c9ae3e465edb1<>res://.godot/imported/Bullet.png-688540b27e12ad9f2bf8f9c3813cd82f.ctex::
+Heart.png::CompressedTexture2D::8607309078863251816::1774855989::1775047140::1::::<><><>0<>0<>3b1e0cbad91e72c505473af1bce33b42<>res://.godot/imported/Heart.png-a8cbe058a58735c60b7def83aa2db616.ctex::
+Ship1.png::CompressedTexture2D::7671974584923080639::1774595365::1775047140::1::::<><><>0<>0<>679f4f77d6f60de9f409ba0b7bd602cb<>res://.godot/imported/Ship1.png-3c059a5284ebb2795a990cd44240cb12.ctex::
+Ship2.png::CompressedTexture2D::6806740048354512260::1774596154::1775047141::1::::<><><>0<>0<>8ce76434ee7789b742d2fe17d7ce7985<>res://.godot/imported/Ship2.png-3f79637e53dadeb0079cea1ab856f379.ctex::
+ship3.png::CompressedTexture2D::5891014105571519991::1774596266::1775047140::1::::<><><>0<>0<>356d4c7990bb6eb48ec54daaaf2c71c7<>res://.godot/imported/ship3.png-1de41d74c78dc5c7f877fee0e45aee2f.ctex::
+::res://Scene/::1775047068
+bullet.tscn::PackedScene::7319921231179998238::1775021065::0::1::::<><><>0<>0<><>::uid://bh1wyunmdyi2b::::res://Scripts/Bullet.gd<>uid://dvjal0b2am0u0::::res://Asset/Bullet.png
+game_ui.tscn::PackedScene::4390506184781605119::1775022325::0::1::::<><><>0<>0<><>::uid://n0fkw05ecv07::::res://Scripts/GameUi.gd<>uid://cf3j2ud7tyuh4::::res://Asset/Bar.png
+health_bar.tscn::PackedScene::4516595509678663015::1774857163::0::1::::<><><>0<>0<><>::uid://cf3j2ud7tyuh4::::res://Asset/Bar.png
+main.tscn::PackedScene::8534270931564978010::1775022380::0::1::::<><><>0<>0<><>::uid://2h6ydwd22k20::::res://Asset/Bg.png<>uid://bj6noakj3abjf::::res://Scene/space_ship.tscn<>uid://b03aoaod560jg::::res://Scripts/EnemySpawner.gd<>uid://cdge4ar0cqs2w::::res://Scene/space_ship_Enemy.tscn<>uid://b3s183xka2jhv::::res://Scene/game_ui.tscn<>uid://bxqtqny2cqx5p::::res://Scene/space_ship_Enemy_1.tscn<>uid://gow3xdbjxn7g::::res://Scene/space_ship_Enemy_2.tscn
+space_ship.tscn::PackedScene::3082930324726259995::1775020798::0::1::::<><><>0<>0<><>::uid://c38iaqk7bj0ce::::res://Asset/Ship2.png<>uid://lvxqg7t4sefb::::res://Scripts/SpaceShip.gd<>uid://dcj3ben28alfy::::res://Scene/bullet.tscn
+space_ship_Enemy.tscn::PackedScene::4996088848219849716::1775021933::0::1::::<><><>0<>0<><>::uid://vupmb7mgnjw6::::res://Scripts/SpaceShipEnemy.gd<>uid://bh1wyunmdyi2b::::res://Scripts/Bullet.gd<>uid://dvjal0b2am0u0::::res://Asset/Bullet.png<>uid://btj6w4pmlj10o::::res://Asset/1_Ship.png
+space_ship_Enemy_1.tscn::PackedScene::4034977048106786919::1775021777::0::1::::<><><>0<>0<><>::uid://vupmb7mgnjw6::::res://Scripts/SpaceShipEnemy.gd<>uid://dcj3ben28alfy::::res://Scene/bullet.tscn<>uid://cwf6c8bnwi8im::::res://Asset/3_Ship (1).png
+space_ship_Enemy_2.tscn::PackedScene::451421339185079586::1775021632::0::1::::<><><>0<>0<><>::uid://vupmb7mgnjw6::::res://Scripts/SpaceShipEnemy.gd<>uid://dcj3ben28alfy::::res://Scene/bullet.tscn<>uid://4tewdmpcfxud::::res://Asset/2_Ship.png
+::res://Scripts/::1775047068
+Bullet.gd::GDScript::2932796114759109479::1775021065::0::1::::<>Area2D<><>0<>0<><>::
+EnemySpawner.gd::GDScript::4198969374677158740::1775021632::0::1::::<>Node2D<><>0<>0<><>::
+GameUi.gd::GDScript::964387049551122070::1775022309::0::1::::GameUi<>Control<><>0<>0<><>::
+SpaceShip.gd::GDScript::816854641866299771::1775021968::0::1::::SpaceShip<>CharacterBody2D<><>0<>0<><>::
+SpaceShipEnemy.gd::GDScript::1516185558409087991::1775021933::0::1::::SpaceShipEnemy<>CharacterBody2D<><>0<>0<><>::

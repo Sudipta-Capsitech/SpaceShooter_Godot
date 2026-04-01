@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://b3s183xka2jhv"]
+
+[ext_resource type="Script" uid="uid://n0fkw05ecv07" path="res://Scripts/GameUi.gd" id="1_gcq35"]
+[ext_resource type="Texture2D" uid="uid://cf3j2ud7tyuh4" path="res://Asset/Bar.png" id="1_pauf8"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_gcq35"]
+texture = ExtResource("1_pauf8")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a5i32"]
+bg_color = Color(0.30108815, 0.8559628, 0.39531216, 1)
+
+[node name="GameUI" type="Control" unique_id=1010296024 node_paths=PackedStringArray("health_bar", "score_label")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_gcq35")
+health_bar = NodePath("HealthBar")
+score_label = NodePath("ScoreLabel")
+
+[node name="HealthBar" type="ProgressBar" parent="." unique_id=1624871186]
+layout_mode = 1
+offset_left = 45.0
+offset_top = 50.0
+offset_right = 325.0
+offset_bottom = 80.0
+theme_override_styles/background = SubResource("StyleBoxTexture_gcq35")
+theme_override_styles/fill = SubResource("StyleBoxFlat_a5i32")
+value = 100.0
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=239301932]
+layout_mode = 1
+offset_left = 285.0
+offset_top = 124.0
+offset_right = 462.0
+offset_bottom = 174.00012
+theme_override_colors/font_color = Color(1, 0.8156863, 0.1764706, 1)
+theme_override_font_sizes/font_size = 36
+text = "Score: "
